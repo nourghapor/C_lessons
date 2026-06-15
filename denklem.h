@@ -1,0 +1,1 @@
+int denklem (int a , int b , int c );
